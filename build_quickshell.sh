@@ -19,20 +19,32 @@ echo "--- 2. Installing All Required Build Dependencies ---"
 # Wayland Protocol Headers & Tools
 
 sudo apt install -y \
-    qt6-base-dev qt6-base-private-dev qt6-tools-dev qt6-svg-dev \
-    qt6-declarative-dev qt6-declarative-private-dev \
+    qt6-base-dev \
+    qt6-base-private-dev \
+    qt6-tools-dev \
+    qt6-svg-dev \
+    qt6-declarative-dev \
+    qt6-declarative-private-dev \
     libqt6qmlcompiler6 \
-    qt6-shadertools-dev qt6-quick3d-dev qt6-quick3d-private-dev \
-    qt6-wayland-dev qt6-wayland-private-dev \
+    qt6-shadertools-dev \
+    qt6-quick3d-dev \
+    qt6-quick3d-private-dev \
+    qt6-wayland-dev \
+    qt6-wayland-private-dev \
     qml-module-qtquick-privatewidgets \
     libcli11-dev \
+    libcpptrace-dev \
     libdrm-dev \
-    libpolkit-qt6-1-dev libpolkit-agent-1-dev \
+    libpolkit-qt6-1-dev \
+    libpolkit-agent-1-dev \
     libjemalloc-dev \
     libpam-dev \
     wayland-protocols \
-    librust-wayland-scanner-dev librust-wayland-protocols-dev librust-wayland-commons-dev \
-    spirv-tools pkg-config
+    librust-wayland-scanner-dev \
+    librust-wayland-protocols-dev \
+    librust-wayland-commons-dev \
+    spirv-tools \
+    pkg-config
 
 echo "--- 3. Cloning Quickshell Repository ---"
 if [ -d "$QUICKSHELL_DIR" ]; then
