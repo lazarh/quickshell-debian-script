@@ -26,6 +26,7 @@ sudo apt install -y \
     qt6-wayland-dev qt6-wayland-private-dev \
     qml-module-qtquick-privatewidgets \
     libcli11-dev \
+    libcpptrace-dev \
     libdrm-dev \
     libpolkit-qt6-1-dev libpolkit-agent-1-dev \
     libjemalloc-dev \
